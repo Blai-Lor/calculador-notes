@@ -1,39 +1,29 @@
-public class Main {
-    public static void main(String[] args) {
-        double[] nota = {7, 8, 6};
-        double suma = 0;
-
-        for (double n : nota) {
-            suma += n;
-        }
-
-        double media = suma / nota.length;
-
-        System.out.println("La media es: " + media);
-    }
-}
-
 import java.util.Scanner;
+
 public class Main {
+
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        System.out.println("Introduce una nota:");
-        double nota = sc.nextDouble();
+        double suma = 0;
+        int cantidadNotas = 3;
 
-        System.out.println("La nota introducida es: " + nota);
+        for (int i = 0; i < cantidadNotas; i++) {
+            System.out.println("Introduce la nota " + (i + 1) + ":");
+            double nota = sc.nextDouble();
+            suma += nota;
+        }
 
-        sc.close();
+        double media = suma / cantidadNotas;
 
-public class Main {
-    public static void main(String[] args) {
-        double media = 6.5;
+        System.out.println("La media es: " + media);
 
         if (media >= 5) {
-            System.out.println("Aprovat");
+            System.out.println("Aprobado");
         } else {
-            System.out.println("Suspès");
+            System.out.println("Suspenso");
         }
+
+        sc.close();
     }
 }
-
